@@ -6,3 +6,6 @@ storage/index/
 storage/reports/
 storage/pycache/
 *.pyc
+storage/*.sqlite
+storage/*.sqlite-wal
+storage/*.sqlite-shm
