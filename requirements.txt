@@ -1,0 +1,7 @@
+streamlit==1.41.1
+pypdf==5.3.0
+scikit-learn==1.5.2
+# numpy 2.x drops Python 3.9 support; keep this project installable on cp39.
+numpy==1.26.4
+joblib==1.4.2
+openai==1.65.1

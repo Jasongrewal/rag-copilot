@@ -1,0 +1,2 @@
+{"id":"example-1","question":"What is the main topic of the document?","expected":["YourDoc.pdf#p1"]}
+{"id":"example-2","question":"List three key definitions and cite the page for each.","expected":["YourDoc.pdf#p2","YourDoc.pdf#p3"]}

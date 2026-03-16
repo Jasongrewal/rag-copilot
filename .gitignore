@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+storage/rag.sqlite
+storage/index/
+storage/reports/
+storage/pycache/
+*.pyc
